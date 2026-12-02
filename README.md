@@ -37,7 +37,7 @@ class OviChowdhuryJoy:
                              "Full-Stack", "DevOps"]
 
     def motto(self):
-        return "Security is not an afterthought — it's the foundation."
+        return "Security is not an afterthought, it's the foundation."
 ```
 
 <br clear="right"/>
@@ -53,7 +53,7 @@ class OviChowdhuryJoy:
 ## 💼 Professional Journey
 
 <details open>
-<summary><b>🚀 Software Engineer — Siscotek Technologies Limited</b> &nbsp;|&nbsp; <code>Oct 2026 – Present</code></summary>
+<summary><b>🚀 Software Engineer - Siscotek Technologies Limited</b> &nbsp;|&nbsp; <code>Oct 2026 – Present</code></summary>
 <br/>
 
 - 🧩 Designing, developing and maintaining scalable software solutions
@@ -63,7 +63,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>👨‍💼 Software Developer Team Lead — Mostafa Group of Industry</b> &nbsp;|&nbsp; <code>Feb 2024 – Sep 2026</code></summary>
+<summary><b>👨‍💼 Software Developer Team Lead - Mostafa Group of Industry</b> &nbsp;|&nbsp; <code>Feb 2024 – Sep 2026</code></summary>
 <br/>
 
 - 🔧 Spearheaded ERP development across multiple sister companies
@@ -74,7 +74,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>🤖 IoT & Software Developer — Web Point Limited</b> &nbsp;|&nbsp; <code>Feb 2023 – Jan 2024</code></summary>
+<summary><b>🤖 IoT & Software Developer - Web Point Limited</b> &nbsp;|&nbsp; <code>Feb 2023 – Jan 2024</code></summary>
 <br/>
 
 - 🏭 Built complex IoT solutions for the logistics industry
@@ -84,7 +84,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>🧭 Lead Developer & Project Manager — Ronark Software LTD</b> &nbsp;|&nbsp; <code>Mar 2021 – Nov 2022</code></summary>
+<summary><b>🧭 Lead Developer & Project Manager - Ronark Software LTD</b> &nbsp;|&nbsp; <code>Mar 2021 – Nov 2022</code></summary>
 <br/>
 
 - 👥 Led client implementation teams of 20+ members
@@ -94,7 +94,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>🔐 Cybersecurity Administrator — Cloud Park IT</b> &nbsp;|&nbsp; <code>Jun 2021 – Nov 2021</code></summary>
+<summary><b>🔐 Cybersecurity Administrator - Cloud Park IT</b> &nbsp;|&nbsp; <code>Jun 2021 – Nov 2021</code></summary>
 <br/>
 
 - 📋 10+ NIST-based security evaluations · **35%** faster threat reporting
@@ -102,7 +102,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>📊 MIS Executive & Cybersecurity Analyst — Ocean Blue Distribution & OMS Electronics</b> &nbsp;|&nbsp; <code>Dec 2020 – Jul 2021</code></summary>
+<summary><b>📊 MIS Executive & Cybersecurity Analyst - Ocean Blue Distribution & OMS Electronics</b> &nbsp;|&nbsp; <code>Dec 2020 – Jul 2021</code></summary>
 <br/>
 
 - 💯 100% on-time delivery of 12 critical projects · **7%** under budget
@@ -110,7 +110,7 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>🎓 Web Development Instructor — Programming Point IT Institute</b> &nbsp;|&nbsp; <code>Apr 2019 – Jul 2020</code></summary>
+<summary><b>🎓 Web Development Instructor - Programming Point IT Institute</b> &nbsp;|&nbsp; <code>Apr 2019 – Jul 2020</code></summary>
 <br/>
 
 - 👨‍🏫 Trained 50+ staff members and 15+ junior developers
@@ -118,23 +118,12 @@ class OviChowdhuryJoy:
 </details>
 
 <details>
-<summary><b>🌐 IT & Networking Associate — K & T Logistics LTD</b> &nbsp;|&nbsp; <code>Jan 2019 – Mar 2019</code></summary>
+<summary><b>🌐 IT & Networking Associate - K & T Logistics LTD</b> &nbsp;|&nbsp; <code>Jan 2019 – Mar 2019</code></summary>
 <br/>
 
 - 📦 Streamlined inventory management and stakeholder relations
 
 </details>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🎓 Education
-
-| 🎓 Degree | 🏛️ Institution | 📅 Year | 📊 Result |
-|:--|:--|:--:|:--:|
-| **M.Sc in Computer Science & Engineering** | *Military Institute of Science and Technology (MIST)* | 2025 | ✅ CGPA **3.55** |
-| **B.Sc in Computer Science & Engineering** | Chittagong Independent University | 2023 | ✅ CGPA **3.72** |
-| **HSC (Science)** | Bepza Public School & College | 2019 | ✅ GPA 3.08 |
-| **SSC** | Eastern Refinery Model High School | 2017 | ✅ GPA 4.59 |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
